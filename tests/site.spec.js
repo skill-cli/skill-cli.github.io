@@ -9,6 +9,7 @@ const installLead = readFileSync("sources/cli/README.md", "utf8")
   .split(/^## Install$/m)[1]
   .trim()
   .split(/\n\s*\n/)[0]
+  .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
   .replace(/[`*_]/g, "")
   .replace(/\s+/g, " ");
 
