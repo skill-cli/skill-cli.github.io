@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/skill-cli/skill-cli.github.io/actions/workflows/ci.yml"><img src="https://github.com/skill-cli/skill-cli.github.io/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-blue" alt="License: AGPL-3.0-only"></a>
 </p>
 
 <p align="center">
@@ -127,6 +127,6 @@ belong in the owning repository, followed by a reviewed source update here.
 
 ## License
 
-Available under the [MIT License](LICENSE). Vendored content retains its owning
+Available under [AGPL-3.0-only](LICENSE). Vendored content retains its owning
 [organization](sources/standard/LICENSE) and [CLI](sources/cli/LICENSE) notices. Google Sans Code is
 licensed under the [SIL Open Font License 1.1](sources/standard/.github/design/fonts/OFL.txt).

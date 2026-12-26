@@ -3,35 +3,35 @@
   "files": [
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": "profile/catalog.json",
       "file": "sources/standard/profile/catalog.json",
       "sha256": "fa2c016d1718887eabf0d369f22c958577d504f46c6233d1b6cdc31d76415656"
     },
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": "profile/assets/icon.png",
       "file": "sources/standard/profile/assets/icon.png",
       "sha256": "ca2bdc90da14e546cbdf760d05c34ba3ab310f6911039fbcbd7ac02b0e694d24"
     },
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": "profile/assets/icon-dark.png",
       "file": "sources/standard/profile/assets/icon-dark.png",
       "sha256": "b412e0ea3ce90b8742bed9aec2885f5ff48c39ffd08f01ee24f954daaafbf395"
     },
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": ".github/design/fonts/GoogleSansCode[MONO,wght].ttf",
       "file": "sources/standard/.github/design/fonts/GoogleSansCode[MONO,wght].ttf",
       "sha256": "74642762fae66d5883077794a763e1086394b8cb72f2623e456e06359dc5c64b"
     },
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": ".github/design/fonts/GoogleSansCode[MONO,wght].ttf",
       "file": "sources/standard/.github/design/fonts/GoogleSansCode[MONO,wght].woff2",
       "sha256": "ed98cac89efbca1e09b896baf1a48dd95f9feacfa7118d59efa1ad2ab692b924",
@@ -39,7 +39,7 @@
     },
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": ".github/design/fonts/OFL.txt",
       "file": "sources/standard/.github/design/fonts/OFL.txt",
       "sha256": "58d145732eea7ee61940a7eccecad160772b8621171b69b62183a5c7eb967740",
@@ -48,66 +48,66 @@
     },
     {
       "repository": "skill-cli/.github",
-      "revision": "49c8f348c8c8a57f3bcf1a6c67e88ac639ce6198",
+      "revision": "b5646c0f520a05485a105ba36ffc0551757ee53c",
       "path": "LICENSE",
       "file": "sources/standard/LICENSE",
-      "sha256": "c32633e65bbeeadd95d9fd0384cbcc3090d8e9b6f4f8cb24f63fa4249a6ca79a"
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": "README.md",
       "file": "sources/cli/README.md",
-      "sha256": "e4c5f574d4a40b6954abe440b5c5e531f32720dd5a71f9f7b1d1d8f8a8c8b587"
+      "sha256": "fc13cf13353cf926ff7d666b5ab4dfd1685e9e954a6acf53fca1a8e16807a3d0"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": "Documentation/Reference/CLI.md",
       "file": "sources/cli/Documentation/Reference/CLI.md",
       "sha256": "e931d792a6453ffeeed6efd91f31ba908b4bcba5d44b117f962b8b246f78b1a3"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": ".github/assets/terminal/terminal-light.svg",
       "file": "sources/cli/.github/assets/terminal/terminal-light.svg",
       "sha256": "e71cb423bc103b437f5c1036003d986c979255cbbb17ec255333c9c70b28055c"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": ".github/assets/terminal/terminal-dark.svg",
       "file": "sources/cli/.github/assets/terminal/terminal-dark.svg",
       "sha256": "c9a88313e25b26ad37bc4791e68ad57416b30a8bc9fd0f9665c66762e78233df"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": ".github/assets/logo/logo-light.png",
       "file": "sources/cli/.github/assets/logo/logo-light.png",
       "sha256": "b412e0ea3ce90b8742bed9aec2885f5ff48c39ffd08f01ee24f954daaafbf395"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": ".github/assets/logo/logo-dark.png",
       "file": "sources/cli/.github/assets/logo/logo-dark.png",
       "sha256": "ca2bdc90da14e546cbdf760d05c34ba3ab310f6911039fbcbd7ac02b0e694d24"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": ".github/assets/social-preview/social-preview.png",
       "file": "sources/cli/.github/assets/social-preview/social-preview.png",
       "sha256": "5313e9978efc2e84fd5a31ea6928d57e424f1e27fb61df69bb1bbf3315c466cf"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "95b95574d1c3dfcbb4ad7ef5bc859e30c5ce0343",
+      "revision": "e06a474c53068fbecfae2c645d0a0efb6cbb852d",
       "path": "LICENSE",
       "file": "sources/cli/LICENSE",
-      "sha256": "9ae2a33a73825aa7432d20210f675857c47987e6af792f9fc628797b8401f737"
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
     }
   ]
 }
