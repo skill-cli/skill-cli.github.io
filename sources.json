@@ -55,56 +55,56 @@
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": "README.md",
       "file": "sources/cli/README.md",
-      "sha256": "2b6cd9a5b493d4cf643a1d1d684a756ed4054ba7f53ce4f62fcb5d0b778cfbaf"
+      "sha256": "cee7b8ee37993a54abcf34771e9da611ff806e5107f6829fcedef8a327bb6581"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": "Documentation/Reference/CLI.md",
       "file": "sources/cli/Documentation/Reference/CLI.md",
-      "sha256": "e67a3c5d087e61503e4742af01263308d9083c64b7b7a7a53dbadc719330f599"
+      "sha256": "559f09fa5e9099005302d17e7767f7807ac7377f2a61e7f27ca6b1f085fb4169"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": ".github/assets/terminal/terminal-light.svg",
       "file": "sources/cli/.github/assets/terminal/terminal-light.svg",
-      "sha256": "ac51d02a6ffa7b891a59858523b658673856aade4e5d4ff2be9ec700ce8df8a3"
+      "sha256": "e71cb423bc103b437f5c1036003d986c979255cbbb17ec255333c9c70b28055c"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": ".github/assets/terminal/terminal-dark.svg",
       "file": "sources/cli/.github/assets/terminal/terminal-dark.svg",
-      "sha256": "aeb0751097d5cf4b277b1295c6dbb3833812d421eac3977e7f2759e2d939ea9c"
+      "sha256": "c9a88313e25b26ad37bc4791e68ad57416b30a8bc9fd0f9665c66762e78233df"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": ".github/assets/logo/logo-light.png",
       "file": "sources/cli/.github/assets/logo/logo-light.png",
       "sha256": "b412e0ea3ce90b8742bed9aec2885f5ff48c39ffd08f01ee24f954daaafbf395"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": ".github/assets/logo/logo-dark.png",
       "file": "sources/cli/.github/assets/logo/logo-dark.png",
       "sha256": "ca2bdc90da14e546cbdf760d05c34ba3ab310f6911039fbcbd7ac02b0e694d24"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": ".github/assets/social-preview/social-preview.png",
       "file": "sources/cli/.github/assets/social-preview/social-preview.png",
       "sha256": "5313e9978efc2e84fd5a31ea6928d57e424f1e27fb61df69bb1bbf3315c466cf"
     },
     {
       "repository": "skill-cli/cli",
-      "revision": "66d43676c32d3030af2c2582e1dfbda17b77a613",
+      "revision": "71392ebfb272652e3094d3c0eb8431cd4c447a5f",
       "path": "LICENSE",
       "file": "sources/cli/LICENSE",
       "sha256": "9ae2a33a73825aa7432d20210f675857c47987e6af792f9fc628797b8401f737"

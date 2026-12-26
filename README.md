@@ -41,11 +41,10 @@ npm run dev
 ```
 
 [`site.json`](site.json) holds the site's name, origin and pinned source repositories and files.
-Everything else, including scripts, styles and tests, is shared with the
-[agents website](https://github.com/agents-tools/agents-tools.github.io), which keeps the same files
-with its own `site.json`. Edit layout and rendering in `scripts/render-site.mjs`, Markdown handling
-in `scripts/markdown.mjs`, and styles in `src/site.css`. Restart `npm run dev` after edits to
-regenerate the pages.
+This site follows the rendering conventions of the
+[Kagome website](https://github.com/kagome-sh/kagome-sh.github.io). Edit layout and rendering in
+`scripts/render-site.mjs`, Markdown handling in `scripts/markdown.mjs`, and styles in
+`src/site.css`. Restart `npm run dev` after edits to regenerate the pages.
 
 Install Chromium once, then run the complete local check:
 
@@ -105,7 +104,7 @@ The organization supplies the variable font and its license; the CLI supplies th
 Fonts are converted using the lockfile-pinned `wawoff2` WebAssembly encoder; `sources:check`
 reproduces them and verifies all input and output bytes without network access. The updater does not
 change the policy workflow pin. Changes to that pin follow the organization's
-[workflow integration guide](https://github.com/agents-tools/.github/blob/master/docs/reference/workflow-integration.md).
+[workflow integration guide](https://github.com/kagome-sh/.github/blob/master/docs/reference/workflow-integration.md).
 
 ## Deployment
 
@@ -121,7 +120,7 @@ pull-request title edits.
 Read the organization's
 [contributing guide](https://github.com/skill-cli/.github/blob/master/CONTRIBUTING.md) and the
 family's
-[maintenance change flow](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md#change-flow).
+[maintenance change flow](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#change-flow).
 Run `npm run check` and review screenshots before proposing a website change. Product copy changes
 belong in the owning repository, followed by a reviewed source update here.
 
