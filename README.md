@@ -77,8 +77,9 @@ test evidence live in ignored `.build/`; Vite writes the deployable site to igno
 local path, SHA-256 and any transform. `sources/` holds the input files and derived assets. GitHub
 Pages artifacts omit hidden paths, so the site serves vendored files with the leading dot removed
 from directory names such as `.github`; `check:links` rejects any hidden path in `dist/`. The font
-license strips trailing spaces and tabs, with its upstream digest recorded as `source_sha256`. Never
-edit these files by hand.
+license strips trailing spaces and tabs. Vendored CLI documentation uses the canonical
+`kagome-sh/kagome-core` repository in labels and links. The manifest records the upstream digest for
+each transformed source as `source_sha256`. Never edit these files by hand.
 
 ```sh
 npm run sources:update

@@ -13,6 +13,12 @@ export const digest = (bytes) => createHash("sha256").update(bytes).digest("hex"
 export const stripTrailingWhitespace = (bytes) =>
   Buffer.from(bytes.toString("latin1").replace(/[ \t]+(?=[\r\n]|$)/g, ""), "latin1");
 
+export const canonicalizeKagomeCoreLinks = (bytes) =>
+  Buffer.from(bytes.toString("utf8").replace(/(kagome-sh\/)core\b(?!-)/g, "$1kagome-core"));
+
+const isCliDocumentation = (key, path) =>
+  key === "cli" && (path === "README.md" || path === "Documentation/Reference/CLI.md");
+
 async function inventory(directory) {
   const files = [];
   for (const entry of await readdir(directory, { withFileTypes: true })) {
@@ -59,6 +65,14 @@ export async function checkSources() {
             throw new Error(`Invalid source digest: ${file}`);
           if (!bytes.equals(stripTrailingWhitespace(bytes)))
             throw new Error(`Trailing whitespace in source: ${file}`);
+        } else if (isCliDocumentation(key, path)) {
+          if (
+            entry.transform !== "canonicalize-kagome-core-links" ||
+            typeof entry.source_sha256 !== "string" ||
+            !/^[0-9a-f]{64}$/.test(entry.source_sha256) ||
+            !bytes.equals(canonicalizeKagomeCoreLinks(bytes))
+          )
+            throw new Error(`Invalid CLI documentation transform: ${file}`);
         } else if (entry.transform) throw new Error(`Unexpected transform: ${file}`);
       }
     }
@@ -108,13 +122,16 @@ async function updateSources(options) {
         );
         const original = Buffer.from(await response.arrayBuffer());
         const stripped = path === ".github/design/fonts/OFL.txt";
+        const canonicalized = isCliDocumentation(key, path);
         for (const converted of path.endsWith(".ttf") ? [false, true] : [false]) {
           const output = converted ? path.replace(/\.ttf$/, ".woff2") : path;
           const bytes = converted
             ? Buffer.from(await compress(original))
             : stripped
               ? stripTrailingWhitespace(original)
-              : original;
+              : canonicalized
+                ? canonicalizeKagomeCoreLinks(original)
+                : original;
           const file = `sources/${key}/${output}`;
           await mkdir(dirname(`.build/${file}`), { recursive: true });
           await writeFile(`.build/${file}`, bytes);
@@ -127,6 +144,9 @@ async function updateSources(options) {
             ...(converted ? { transform: "wawoff2@2.0.1" } : {}),
             ...(stripped
               ? { transform: "strip-trailing-whitespace", source_sha256: digest(original) }
+              : {}),
+            ...(canonicalized
+              ? { transform: "canonicalize-kagome-core-links", source_sha256: digest(original) }
               : {}),
           });
         }
